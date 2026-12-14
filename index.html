@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CLICKKART BD | E-commerce Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <!-- Logo -->
+      <a href="/" class="brand">
+        <img src="logo.jpg" alt="CLICKKART BD logo" class="brand-logo">
+        <span class="brand-name">CLICKKART BD</span>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link">Home</a></li>
+          <li><a href="#" class="nav-link">Products</a></li>
+          <li><a href="#" class="nav-link">Categories</a></li>
+          <li><a href="#" class="nav-link">About</a></li>
+          <li><a href="#" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right side: Search + Auth + Bag -->
+      <div class="header-actions">
+        <button class="action-btn search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21 -4.3-4.3"/></svg>
+        </button>
+
+        <button class="action-btn auth-btn" aria-label="Sign in / Sign up">
+          Sign in
+        </button>
+
+        <button class="action-btn bag-btn" aria-label="Shopping bag" data-cart-count="0">
+          <svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 8h16l1 16H3L4 8zM8 8V6a4 4 0 0 1 8 0v2"/>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero-title">Welcome to CLICKKART BD</h1>
+      <p class="hero-subtitle">Your one-stop shop for quality products at great prices.</p>
+      <a href="#" class="btn btn-primary">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="product-grid" id="product-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <img src="https://placehold.co/400x600?text=Haze+Square+Frame" alt="Haze Square Frame" class="product-image">
+          <div class="product-info">
+            <h3 class="product-title">Haze Square Frame</h3>
+            <p class="product-price">$189.00</p>
+            <p class="product-desc">Lilac knit and tinted squares.</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <img src="https://placehold.co/400x600?text=Tinted+Lens+Upgrade" alt="Tinted Lens Upgrade" class="product-image">
+          <div class="product-info">
+            <h3 class="product-title">Tinted Lens Upgrade</h3>
+            <p class="product-price">$59.00</p>
+            <p class="product-desc">Enhanced visibility with tinted lenses.</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <img src="https://placehold.co/400x600?text=Leather+Frame+Case" alt="Leather Frame Case" class="product-image">
+          <div class="product-info">
+            <h3 class="product-title">Leather Frame Case</h3>
+            <p class="product-price">$45.00</p>
+            <p class="product-desc">Premium leather case for your frames.</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 CLICKKART BD. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
