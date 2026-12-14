@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import Carousel from "@/components/Carousel";
 
 export default function Home() {
   return (
@@ -17,57 +18,8 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="products-section" id="products">
-          <div className="container">
-            <h2 className="section-title">Featured Products</h2>
-            <div className="product-grid" id="product-grid">
-              {/* Product 1 */}
-              <div className="product-card">
-                <img
-                  src="https://placehold.co/400x600?text=Haze+Square+Frame"
-                  alt="Haze Square Frame"
-                  className="product-image"
-                />
-                <div className="product-info">
-                  <h3 className="product-title">Haze Square Frame</h3>
-                  <p className="product-price">$189.00</p>
-                  <p className="product-desc">Lilac knit and tinted squares.</p>
-                  <button className="add-to-cart-btn">Add to Cart</button>
-                </div>
-              </div>
-
-              {/* Product 2 */}
-              <div className="product-card">
-                <img
-                  src="https://placehold.co/400x600?text=Tinted+Lens+Upgrade"
-                  alt="Tinted Lens Upgrade"
-                  className="product-image"
-                />
-                <div className="product-info">
-                  <h3 className="product-title">Tinted Lens Upgrade</h3>
-                  <p className="product-price">$59.00</p>
-                  <p className="product-desc">Enhanced visibility with tinted lenses.</p>
-                  <button className="add-to-cart-btn">Add to Cart</button>
-                </div>
-              </div>
-
-              {/* Product 3 */}
-              <div className="product-card">
-                <img
-                  src="https://placehold.co/400x600?text=Leather+Frame+Case"
-                  alt="Leather Frame Case"
-                  className="product-image"
-                />
-                <div className="product-info">
-                  <h3 className="product-title">Leather Frame Case</h3>
-                  <p className="product-price">$45.00</p>
-                  <p className="product-desc">Premium leather case for your frames.</p>
-                  <button className="add-to-cart-btn">Add to Cart</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* Phase 2: full-width runway carousel (NOT inside .product-grid) */}
+        <Carousel />
       </main>
 
       <footer className="site-footer">
